@@ -1,8 +1,26 @@
 {
-  "updated_at": "2026-11-30T04:59:20.829Z",
+  "updated_at": "2026-11-30T17:42:49.133Z",
   "source": "shopserve-new-arrivals-scrape+basic-api",
   "count": 40,
   "items": [
+    {
+      "name": "フランス代表 26/27 ヘリテージジャージ",
+      "price": "¥25,300",
+      "img": "https://image1.shopserve.jp/rugbygoods.com/pic-labo/limg/KU7695-1.jpg?t=20261130145317",
+      "url": "https://www.rugbygoods.com/SHOP/KU7695.html"
+    },
+    {
+      "name": "フランス代表 26/27 GYMショーツ",
+      "price": "¥16,500",
+      "img": "https://image1.shopserve.jp/rugbygoods.com/pic-labo/limg/KF8879-6.jpg?t=20261130144048",
+      "url": "https://www.rugbygoods.com/SHOP/KF8879.html"
+    },
+    {
+      "name": "フランス代表 26/27 Two-Tone Snapback キャップ",
+      "price": "¥9,900",
+      "img": "https://image1.shopserve.jp/rugbygoods.com/pic-labo/limg/KY2195-1.jpg?t=20261130142845",
+      "url": "https://www.rugbygoods.com/SHOP/KY2159.html"
+    },
     {
       "name": "ラグビー日本代表 2027年 オフィシャル 壁掛カレンダー",
       "price": "¥3,080",
@@ -224,24 +242,6 @@
       "price": "¥29,700",
       "img": "https://image1.shopserve.jp/rugbygoods.com/pic-labo/limg/IU6654-1.jpg?t=20261022130633",
       "url": "https://www.rugbygoods.com/SHOP/IU6654.html"
-    },
-    {
-      "name": "IMPACT V2 Premium Vented アイランドフラワー パシフィックブルー",
-      "price": "¥13,750",
-      "img": "https://image1.shopserve.jp/rugbygoods.com/pic-labo/limg/Image_20261021_134601_824-removebg-preview.png?t=20261021134701",
-      "url": "https://www.rugbygoods.com/SHOP/im-v2-if-PB.html"
-    },
-    {
-      "name": "IMPACT V2 Premium Vented 蒼銀龍",
-      "price": "¥13,750",
-      "img": "https://image1.shopserve.jp/rugbygoods.com/pic-labo/limg/Image_20261021_134213_664-removebg-preview.png?t=20261021134339",
-      "url": "https://www.rugbygoods.com/SHOP/im-v2-DRGNB.html"
-    },
-    {
-      "name": "IMPACT V2 Premium Vented 紅炎龍",
-      "price": "¥13,750",
-      "img": "https://image1.shopserve.jp/rugbygoods.com/pic-labo/limg/Image_20261021_134213_763-removebg-preview.png?t=20261021134403",
-      "url": "https://www.rugbygoods.com/SHOP/im-v2-DRGNR.html"
     }
   ]
 }
