@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-11-30T17:42:49.133Z",
+  "updated_at": "2026-12-01T08:02:36.233Z",
   "source": "shopserve-new-arrivals-scrape+basic-api",
   "count": 40,
   "items": [
+    {
+      "name": "RUGBY WORLDCUP AUSTRALIA 2027 国旗キーリング【全24種類】",
+      "price": "¥1,980",
+      "img": "https://image1.shopserve.jp/rugbygoods.com/pic-labo/limg/RWC2027KEY24-1.jpeg?t=20261201112101",
+      "url": "https://www.rugbygoods.com/SHOP/RWC2027KEY24.html"
+    },
+    {
+      "name": "RUGBY WORLDCUP AUSTRALIA 2027  ボトルオープナー マグネット",
+      "price": "¥1,650",
+      "img": "https://image1.shopserve.jp/rugbygoods.com/pic-labo/limg/RWC2027MGBOTOP-1.jpg?t=20261201103036",
+      "url": "https://www.rugbygoods.com/SHOP/RWC2027MGBOTOP.html"
+    },
+    {
+      "name": "RUGBY WORLDCUP AUSTRALIA 2027 マウスガードキーリング",
+      "price": "¥1,980",
+      "img": "https://image1.shopserve.jp/rugbygoods.com/pic-labo/limg/RWC2027MOTKEY-1.jpg?t=20261201102551",
+      "url": "https://www.rugbygoods.com/SHOP/RWC2027MOTKEY.html"
+    },
+    {
+      "name": "RUGBY WORLDCUP AUSTRALIA 2027 キーリング 24Nations",
+      "price": "¥1,980",
+      "img": "https://image1.shopserve.jp/rugbygoods.com/pic-labo/limg/RWC2027KEY24N-1.jpg?t=20261201105233",
+      "url": "https://www.rugbygoods.com/SHOP/RWC2027KEY24N.html"
+    },
     {
       "name": "フランス代表 26/27 ヘリテージジャージ",
       "price": "¥25,300",
@@ -48,19 +72,19 @@
     {
       "name": "レッズ 2027 Pasifika WARM UP Tシャツ",
       "price": "¥11,000",
-      "img": "https://image1.shopserve.jp/rugbygoods.com/pic-labo/limg/LINE_ALBUM_Reds_261120_1.jpg?t=20261120145544",
+      "img": "https://image1.shopserve.jp/rugbygoods.com/pic-labo/limg/Q-A010955989n-1.webp?t=20261201110513",
       "url": "https://www.rugbygoods.com/SHOP/Q-A010955989.html"
     },
     {
       "name": "レッズ 2027  Pasifika シングレット",
       "price": "¥9,900",
-      "img": "https://image1.shopserve.jp/rugbygoods.com/pic-labo/limg/LINE_ALBUM_Reds_261120_4.jpg?t=20261120144901",
+      "img": "https://image1.shopserve.jp/rugbygoods.com/pic-labo/limg/Q-A010921989n-1.webp?t=20261201110636",
       "url": "https://www.rugbygoods.com/SHOP/Q-A010921989.html"
     },
     {
       "name": "レッズ 2027  Pasifika GYMショーツ",
       "price": "¥11,000",
-      "img": "https://image1.shopserve.jp/rugbygoods.com/pic-labo/limg/LINE_ALBUM_Reds_261120_6.jpg?t=20261120144152",
+      "img": "https://image1.shopserve.jp/rugbygoods.com/pic-labo/limg/Q-A010917989n-1.png?t=20261201110841",
       "url": "https://www.rugbygoods.com/SHOP/Q-A010917989.html"
     },
     {
@@ -218,30 +242,6 @@
       "price": "¥29,700",
       "img": "https://image1.shopserve.jp/rugbygoods.com/pic-labo/limg/35256KW-1.jpg?t=20261023112425",
       "url": "https://www.rugbygoods.com/SHOP/35256KW.html"
-    },
-    {
-      "name": "スタッドフランセ 26/27 サードショーツ",
-      "price": "¥15,400",
-      "img": "https://image1.shopserve.jp/rugbygoods.com/pic-labo/limg/332L7LW-1.jpg?t=20261023111115",
-      "url": "https://www.rugbygoods.com/SHOP/332L7LW.html"
-    },
-    {
-      "name": "RCトゥーロン 26/27 サードジャージ",
-      "price": "¥29,700",
-      "img": "https://image1.shopserve.jp/rugbygoods.com/pic-labo/limg/A36154-1.jpg?t=20261022170136",
-      "url": "https://www.rugbygoods.com/SHOP/A36154.html"
-    },
-    {
-      "name": "RCトゥーロン 26/27 キャップ",
-      "price": "¥11,000",
-      "img": "https://image1.shopserve.jp/rugbygoods.com/pic-labo/limg/A36152-1.jpg?t=20261022165400",
-      "url": "https://www.rugbygoods.com/SHOP/A36152.html"
-    },
-    {
-      "name": "スタッド・トゥールーザン 26/27 ホームジャージ",
-      "price": "¥29,700",
-      "img": "https://image1.shopserve.jp/rugbygoods.com/pic-labo/limg/IU6654-1.jpg?t=20261022130633",
-      "url": "https://www.rugbygoods.com/SHOP/IU6654.html"
     }
   ]
 }
