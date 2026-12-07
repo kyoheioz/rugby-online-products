@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T05:03:51.345Z",
+  "updated_at": "2026-12-07T17:49:43.561Z",
   "source": "shopserve-new-arrivals-scrape+basic-api",
   "count": 40,
   "items": [
@@ -136,6 +136,30 @@
       "url": "https://www.rugbygoods.com/SHOP/CSI-HU27MWWJ1.html"
     },
     {
+      "name": "チーフス 2027 トラックパンツ",
+      "price": "¥12,100",
+      "img": "https://image1.shopserve.jp/rugbygoods.com/pic-labo/limg/CSI-CH27MTP1-1.png?t=20261207161101",
+      "url": "https://www.rugbygoods.com/SHOP/CSI-CH27MTP1.html"
+    },
+    {
+      "name": "クルセーダース 2027 トラックパンツ",
+      "price": "¥12,100",
+      "img": "https://image1.shopserve.jp/rugbygoods.com/pic-labo/limg/CSI-CR27MTP1-1.png?t=20261207161024",
+      "url": "https://www.rugbygoods.com/SHOP/CSI-CR27MTP1.html"
+    },
+    {
+      "name": "ブルーズ 2027 トラックパンツ",
+      "price": "¥12,100",
+      "img": "https://image1.shopserve.jp/rugbygoods.com/pic-labo/limg/CSI-BU27MTP1-1.png?t=20261207160943",
+      "url": "https://www.rugbygoods.com/SHOP/CSI-BU27MTP1.html"
+    },
+    {
+      "name": "ハイランダーズ 2027 トラックパンツ",
+      "price": "¥12,100",
+      "img": "https://image1.shopserve.jp/rugbygoods.com/pic-labo/limg/CSI-HI27MTP1-1.png?t=20261207160814",
+      "url": "https://www.rugbygoods.com/SHOP/CSI-HI27MTP1.html"
+    },
+    {
       "name": "ハリケーンズ 2027 ポロシャツ",
       "price": "¥11,000",
       "img": "https://image1.shopserve.jp/rugbygoods.com/pic-labo/limg/CSI-HU27MP1-1.jpg?t=20261202142741",
@@ -218,30 +242,6 @@
       "price": "¥11,000",
       "img": "https://image1.shopserve.jp/rugbygoods.com/pic-labo/limg/CSI-BU27MT2-1.jpg?t=20261202123459",
       "url": "https://www.rugbygoods.com/SHOP/CSI-BU27MT2.html"
-    },
-    {
-      "name": "ハイランダーズ 2027 トレーニングTシャツ",
-      "price": "¥11,000",
-      "img": "https://image1.shopserve.jp/rugbygoods.com/pic-labo/limg/CSI-HI27MT4-1.jpg?t=20261202123224",
-      "url": "https://www.rugbygoods.com/SHOP/CSI-HI27MT4.html"
-    },
-    {
-      "name": "ハリケーンズ 2027トレーニングシングレット",
-      "price": "¥9,900",
-      "img": "https://image1.shopserve.jp/rugbygoods.com/pic-labo/limg/CSI-HU27MSI1-1.jpg?t=20261202120808",
-      "url": "https://www.rugbygoods.com/SHOP/CSI-HU27MSI1.html"
-    },
-    {
-      "name": "チーフス 2027トレーニングシングレット レッド",
-      "price": "¥9,900",
-      "img": "https://image1.shopserve.jp/rugbygoods.com/pic-labo/limg/CSI-CH27MSI2-1.jpg?t=20261202120619",
-      "url": "https://www.rugbygoods.com/SHOP/CSI-CH27MSI2.html"
-    },
-    {
-      "name": "チーフス 2027トレーニングシングレット ブラック",
-      "price": "¥9,900",
-      "img": "https://image1.shopserve.jp/rugbygoods.com/pic-labo/limg/CSI-CH27MSI1-1.jpg?t=20261202120409",
-      "url": "https://www.rugbygoods.com/SHOP/CSI-CH27MSI1.html"
     }
   ]
 }
