@@ -1,8 +1,116 @@
 {
-  "updated_at": "2026-12-09T19:37:27.197Z",
+  "updated_at": "2026-12-10T11:58:00.358Z",
   "source": "shopserve-new-arrivals-scrape+basic-api",
   "count": 40,
   "items": [
+    {
+      "name": "横浜キヤノンイーグルス ロングスリーブ リージョンティー(ユニセックス）",
+      "price": "¥7,700",
+      "img": "https://image1.shopserve.jp/rugbygoods.com/pic-labo/limg/RLU42722-1.png?t=20261210180449",
+      "url": "https://www.rugbygoods.com/SHOP/RLU42722.html"
+    },
+    {
+      "name": "三菱重工相模原ダイナボアーズ ロングスリーブ リージョンティー(ユニセックス)",
+      "price": "¥7,700",
+      "img": "https://image1.shopserve.jp/rugbygoods.com/pic-labo/limg/RLU42723-1.png?t=20261210180113",
+      "url": "https://www.rugbygoods.com/SHOP/RLU42723.html"
+    },
+    {
+      "name": "東芝ブレイブルーパス武蔵 ロングスリーブ リージョンティー(ユニセックス）",
+      "price": "¥7,700",
+      "img": "https://image1.shopserve.jp/rugbygoods.com/pic-labo/limg/RLU42721-1.png?t=20261210175613",
+      "url": "https://www.rugbygoods.com/SHOP/RLU42721.html"
+    },
+    {
+      "name": "トヨタヴェルブリッツ ロングスリーブ リージョンティー(ユニセックス)",
+      "price": "¥7,700",
+      "img": "https://image1.shopserve.jp/rugbygoods.com/pic-labo/limg/RLU42730-1.png?t=20261210175053",
+      "url": "https://www.rugbygoods.com/SHOP/RLU42730.html"
+    },
+    {
+      "name": "横浜キヤノンイーグルス ショートスリーブ リージョンティー（ユニセックス）",
+      "price": "¥6,600",
+      "img": "https://image1.shopserve.jp/rugbygoods.com/pic-labo/limg/RLUT2703-1.png?t=20261210174136",
+      "url": "https://www.rugbygoods.com/SHOP/RLUT2703.html"
+    },
+    {
+      "name": "三菱重工相模原ダイナボアーズ ショートスリーブ リージョンティー（ユニセックス）",
+      "price": "¥6,600",
+      "img": "https://image1.shopserve.jp/rugbygoods.com/pic-labo/limg/RLUT2705-1.png?t=20261210173710",
+      "url": "https://www.rugbygoods.com/SHOP/RLUT2705.html"
+    },
+    {
+      "name": "東芝ブレイブルーパス武蔵 ショートスリーブ リージョンティー（ユニセックス）",
+      "price": "¥6,600",
+      "img": "https://image1.shopserve.jp/rugbygoods.com/pic-labo/limg/RLUT2701-1.png?t=20261210172922",
+      "url": "https://www.rugbygoods.com/SHOP/RLUT2701.html"
+    },
+    {
+      "name": "トヨタヴェルブリッツ ショートスリーブ リージョンティー（ユニセックス）",
+      "price": "¥6,600",
+      "img": "https://image1.shopserve.jp/rugbygoods.com/pic-labo/limg/RLUT2709-1.png?t=20261210172355",
+      "url": "https://www.rugbygoods.com/SHOP/RLUT2709.html"
+    },
+    {
+      "name": "横浜キヤノンイーグルス マルチパック",
+      "price": "¥2,200",
+      "img": "https://image1.shopserve.jp/rugbygoods.com/pic-labo/limg/RLUB2730-1.jpeg?t=20261210153205",
+      "url": "https://www.rugbygoods.com/SHOP/RLUB2730.html"
+    },
+    {
+      "name": "三菱重工相模原ダイナボアーズ マルチパック",
+      "price": "¥2,200",
+      "img": "https://image1.shopserve.jp/rugbygoods.com/pic-labo/limg/RLUB2735-1.jpeg?t=20261210152429",
+      "url": "https://www.rugbygoods.com/SHOP/RLUB2731.html"
+    },
+    {
+      "name": "東芝ブレイブルーパス武蔵 マルチパック",
+      "price": "¥2,200",
+      "img": "https://image1.shopserve.jp/rugbygoods.com/pic-labo/limg/RLUB2729-1.png?t=20261210152310",
+      "url": "https://www.rugbygoods.com/SHOP/RLUB2729.html"
+    },
+    {
+      "name": "トヨタヴェルブリッツ マルチパック",
+      "price": "¥2,200",
+      "img": "https://image1.shopserve.jp/rugbygoods.com/pic-labo/limg/RLUB2731-1.jpeg?t=20261210152833",
+      "url": "https://www.rugbygoods.com/SHOP/RLUB2735.html"
+    },
+    {
+      "name": "横浜キヤノンイーグルス キャップ（ユニセックス）",
+      "price": "¥6,600",
+      "img": "https://image1.shopserve.jp/rugbygoods.com/pic-labo/limg/Image_89E1482E-1B32-4706-8080-C8FE67937DA3.png?t=20261210150258",
+      "url": "https://www.rugbygoods.com/SHOP/RLUC2722.html"
+    },
+    {
+      "name": "三菱重工相模原ダイナボアーズ キャップ（ユニセックス）",
+      "price": "¥6,600",
+      "img": "https://image1.shopserve.jp/rugbygoods.com/pic-labo/limg/RLUC2723-1.png?t=20261210150343",
+      "url": "https://www.rugbygoods.com/SHOP/RLUC2723.html"
+    },
+    {
+      "name": "東芝ブレイブルーパス武蔵 キャップ(ユニセックス)",
+      "price": "¥6,600",
+      "img": "https://image1.shopserve.jp/rugbygoods.com/pic-labo/limg/RLUC2721-1.png?t=20261210145821",
+      "url": "https://www.rugbygoods.com/SHOP/RLUC2721.html"
+    },
+    {
+      "name": "トヨタヴェルブリッツ キャップ（ユニセックス）",
+      "price": "¥6,600",
+      "img": "https://image1.shopserve.jp/rugbygoods.com/pic-labo/limg/RLUC2733-1.png?t=20261210145152",
+      "url": "https://www.rugbygoods.com/SHOP/RLUC2733.html"
+    },
+    {
+      "name": "南アフリカ代表 スプリングボクス 25/26 クルートップ スウェット",
+      "price": "¥24,200",
+      "img": "https://image1.shopserve.jp/rugbygoods.com/pic-labo/limg/IU4611-1.jpg?t=20261210120922",
+      "url": "https://www.rugbygoods.com/SHOP/IU4611.html"
+    },
+    {
+      "name": "オーストラリア代表 ワラビーズ 26/27 Pre Match  Tシャツ",
+      "price": "¥22,000",
+      "img": "https://image1.shopserve.jp/rugbygoods.com/pic-labo/limg/TM14468-1.jpg?t=20261210115819",
+      "url": "https://www.rugbygoods.com/SHOP/TM14468.html"
+    },
     {
       "name": "ハリケーンズ 2027 ホームジャージ",
       "price": "¥18,700",
@@ -134,114 +242,6 @@
       "price": "¥17,600",
       "img": "https://image1.shopserve.jp/rugbygoods.com/pic-labo/limg/CSI-HU27MWWJ1-1.jpg?t=20261202143835",
       "url": "https://www.rugbygoods.com/SHOP/CSI-HU27MWWJ1.html"
-    },
-    {
-      "name": "チーフス 2027 トラックパンツ",
-      "price": "¥12,100",
-      "img": "https://image1.shopserve.jp/rugbygoods.com/pic-labo/limg/CSI-CH27MTP1-1.png?t=20261207161101",
-      "url": "https://www.rugbygoods.com/SHOP/CSI-CH27MTP1.html"
-    },
-    {
-      "name": "クルセーダース 2027 トラックパンツ",
-      "price": "¥12,100",
-      "img": "https://image1.shopserve.jp/rugbygoods.com/pic-labo/limg/CSI-CR27MTP1-1.png?t=20261207161024",
-      "url": "https://www.rugbygoods.com/SHOP/CSI-CR27MTP1.html"
-    },
-    {
-      "name": "ブルーズ 2027 トラックパンツ",
-      "price": "¥12,100",
-      "img": "https://image1.shopserve.jp/rugbygoods.com/pic-labo/limg/CSI-BU27MTP1-1.png?t=20261207160943",
-      "url": "https://www.rugbygoods.com/SHOP/CSI-BU27MTP1.html"
-    },
-    {
-      "name": "ハイランダーズ 2027 トラックパンツ",
-      "price": "¥12,100",
-      "img": "https://image1.shopserve.jp/rugbygoods.com/pic-labo/limg/CSI-HI27MTP1-1.png?t=20261207160814",
-      "url": "https://www.rugbygoods.com/SHOP/CSI-HI27MTP1.html"
-    },
-    {
-      "name": "ハリケーンズ 2027 ポロシャツ",
-      "price": "¥11,000",
-      "img": "https://image1.shopserve.jp/rugbygoods.com/pic-labo/limg/CSI-HU27MP1-1.jpg?t=20261202142741",
-      "url": "https://www.rugbygoods.com/SHOP/CSI-HU27MP1.html"
-    },
-    {
-      "name": "チーフス 2027 ポロシャツ",
-      "price": "¥11,000",
-      "img": "https://image1.shopserve.jp/rugbygoods.com/pic-labo/limg/CSI-CH27MP1-1.jpg?t=20261202142549",
-      "url": "https://www.rugbygoods.com/SHOP/CSI-CH27MP1.html"
-    },
-    {
-      "name": "クルセーダース 2027 ポロシャツ",
-      "price": "¥11,000",
-      "img": "https://image1.shopserve.jp/rugbygoods.com/pic-labo/limg/CSI-CR27MP1-1.jpg?t=20261202143129",
-      "url": "https://www.rugbygoods.com/SHOP/CSI-CR27MP1.html"
-    },
-    {
-      "name": "ブルーズ 2027 ポロシャツ",
-      "price": "¥11,000",
-      "img": "https://image1.shopserve.jp/rugbygoods.com/pic-labo/limg/CSI-BU27MP1-1.jpg?t=20261202142052",
-      "url": "https://www.rugbygoods.com/SHOP/CSI-BU27MP1.html"
-    },
-    {
-      "name": "ハイランダーズ 2027 ポロシャツ",
-      "price": "¥11,000",
-      "img": "https://image1.shopserve.jp/rugbygoods.com/pic-labo/limg/CSI-HI27MP1-1.jpg?t=20261202142037",
-      "url": "https://www.rugbygoods.com/SHOP/CSI-HI27MP1.html"
-    },
-    {
-      "name": "ハリケーンズ 2027 長袖トレーニングTシャツ",
-      "price": "¥12,100",
-      "img": "https://image1.shopserve.jp/rugbygoods.com/pic-labo/limg/CSI-HU27MLT1-1.jpg?t=20261202140445",
-      "url": "https://www.rugbygoods.com/SHOP/CSI-HU27MLT1.html"
-    },
-    {
-      "name": "チーフス 2027 長袖トレーニングTシャツ",
-      "price": "¥12,100",
-      "img": "https://image1.shopserve.jp/rugbygoods.com/pic-labo/limg/CSI-CH27MLT1-1.jpg?t=20261202140041",
-      "url": "https://www.rugbygoods.com/SHOP/CSI-CH27MLT1.html"
-    },
-    {
-      "name": "クルセーダース 2027 長袖トレーニングTシャツ",
-      "price": "¥12,100",
-      "img": "https://image1.shopserve.jp/rugbygoods.com/pic-labo/limg/CSI-CR27MLT1-1.jpg?t=20261202140250",
-      "url": "https://www.rugbygoods.com/SHOP/CSI-CR27MLT1.html"
-    },
-    {
-      "name": "ブルーズ 2027 長袖トレーニングTシャツ",
-      "price": "¥12,100",
-      "img": "https://image1.shopserve.jp/rugbygoods.com/pic-labo/limg/CSI-BU27MLT1-1.jpg?t=20261202135818",
-      "url": "https://www.rugbygoods.com/SHOP/CSI-BU27MLT1.html"
-    },
-    {
-      "name": "ハイランダーズ 2027 長袖トレーニングTシャツ",
-      "price": "¥12,100",
-      "img": "https://image1.shopserve.jp/rugbygoods.com/pic-labo/limg/CSI-HI27MLT1-1.jpg?t=20261202135539",
-      "url": "https://www.rugbygoods.com/SHOP/CSI-HI27MLT1.html"
-    },
-    {
-      "name": "ハリケーンズ 2027 トレーニングTシャツ",
-      "price": "¥11,000",
-      "img": "https://image1.shopserve.jp/rugbygoods.com/pic-labo/limg/CSI-HU27MT1-1.jpg?t=20261202124204",
-      "url": "https://www.rugbygoods.com/SHOP/CSI-HU27MT1.html"
-    },
-    {
-      "name": "チーフス 2027 トレーニングTシャツ",
-      "price": "¥11,000",
-      "img": "https://image1.shopserve.jp/rugbygoods.com/pic-labo/limg/CSI-CH27MT1-1.jpg?t=20261202123951",
-      "url": "https://www.rugbygoods.com/SHOP/CSI-CH27MT1.html"
-    },
-    {
-      "name": "クルセーダース 2027 トレーニングTシャツ",
-      "price": "¥11,000",
-      "img": "https://image1.shopserve.jp/rugbygoods.com/pic-labo/limg/CSI-CR27MT2-1.jpg?t=20261202123753",
-      "url": "https://www.rugbygoods.com/SHOP/CSI-CR27MT2.html"
-    },
-    {
-      "name": "ブルーズ 2027 トレーニングTシャツ",
-      "price": "¥11,000",
-      "img": "https://image1.shopserve.jp/rugbygoods.com/pic-labo/limg/CSI-BU27MT2-1.jpg?t=20261202123459",
-      "url": "https://www.rugbygoods.com/SHOP/CSI-BU27MT2.html"
     }
   ]
 }
