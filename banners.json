@@ -1,8 +1,13 @@
 {
-  "updated_at": "2026-12-10T11:58:02.508Z",
+  "updated_at": "2026-12-11T05:11:36.633Z",
   "source": "rugbygoods-top-swiper-scrape",
-  "count": 16,
+  "count": 17,
   "items": [
+    {
+      "url": "https://www.rugbygoods.com/SHOP/1150456/892830/list.html",
+      "img": "https://www.rugbygoods.com/pic-labo/Image_One_CCC_bn_1.webp",
+      "alt": ""
+    },
     {
       "url": "https://www.rugbygoods.com/SHOP/920263/892749/list.html",
       "img": "https://www.rugbygoods.com/pic-labo/CLASSIC2027bn2-1.webp",

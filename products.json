@@ -1,8 +1,14 @@
 {
-  "updated_at": "2026-12-10T11:58:00.358Z",
+  "updated_at": "2026-12-11T05:11:34.418Z",
   "source": "shopserve-new-arrivals-scrape+basic-api",
   "count": 40,
   "items": [
+    {
+      "name": "ピースエイト めぐ流ナビパッチ",
+      "price": "¥2,200",
+      "img": "https://image1.shopserve.jp/rugbygoods.com/pic-labo/limg/1_000000000065.png?t=20261211115518",
+      "url": "https://www.rugbygoods.com/SHOP/RE003NAVIP.html"
+    },
     {
       "name": "横浜キヤノンイーグルス ロングスリーブ リージョンティー(ユニセックス）",
       "price": "¥7,700",
@@ -236,12 +242,6 @@
       "price": "¥16,500",
       "img": "https://image1.shopserve.jp/rugbygoods.com/pic-labo/limg/CSI-HI27MHO1-1.jpg?t=20261202151845",
       "url": "https://www.rugbygoods.com/SHOP/CSI-HI27MHO1.html"
-    },
-    {
-      "name": "ハリケーンズ 2027 WET WEATHERジャケット",
-      "price": "¥17,600",
-      "img": "https://image1.shopserve.jp/rugbygoods.com/pic-labo/limg/CSI-HU27MWWJ1-1.jpg?t=20261202143835",
-      "url": "https://www.rugbygoods.com/SHOP/CSI-HU27MWWJ1.html"
     }
   ]
 }
