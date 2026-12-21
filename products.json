@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T20:54:12.867Z",
+  "updated_at": "2026-12-21T03:00:44.376Z",
   "source": "shopserve-new-arrivals-scrape+basic-api",
   "count": 40,
   "items": [
@@ -20,6 +20,72 @@
       "price": "¥2,420",
       "img": "https://image1.shopserve.jp/rugbygoods.com/pic-labo/limg/GB9015-1.png?t=20261218153332",
       "url": "https://www.rugbygoods.com/SHOP/GB9015.html"
+    },
+    {
+      "name": "福袋【サイズ：8（J/S、130cm相当）】子供用",
+      "price": "¥19,800",
+      "img": "https://image1.shopserve.jp/rugbygoods.com/pic-labo/limg/fukubukuro_2027_KIDS_8.png?t=20261217171743",
+      "url": "https://www.rugbygoods.com/SHOP/fukubukuro27-8.html"
+    },
+    {
+      "name": "福袋【サイズ：10（J/M、140cm相当）】子供用",
+      "price": "¥19,800",
+      "img": "https://image1.shopserve.jp/rugbygoods.com/pic-labo/limg/fukubukuro_2027_KIDS_10.png?t=20261217171557",
+      "url": "https://www.rugbygoods.com/SHOP/fukubukuro27-10.html"
+    },
+    {
+      "name": "福袋【サイズ：12（J/L、150cm相当）】子供用",
+      "price": "¥19,800",
+      "img": "https://image1.shopserve.jp/rugbygoods.com/pic-labo/limg/fukubukuro_2027_KIDS12.png?t=20261217171358",
+      "url": "https://www.rugbygoods.com/SHOP/fukubukuro27-12.html"
+    },
+    {
+      "name": "福袋【サイズ：14（J/XL、160cm相当）】子供用",
+      "price": "¥19,800",
+      "img": "https://image1.shopserve.jp/rugbygoods.com/pic-labo/limg/fukubukuro_2027_KIDS_14.png?t=20261217171519",
+      "url": "https://www.rugbygoods.com/SHOP/fukubukuro27-14.html"
+    },
+    {
+      "name": "福袋【サイズ：XS】2027 大人用",
+      "price": "¥19,800",
+      "img": "https://image1.shopserve.jp/rugbygoods.com/pic-labo/limg/fukubukuro_2027_XS.png?t=20261217170706",
+      "url": "https://www.rugbygoods.com/SHOP/fukubukuro27-XS.html"
+    },
+    {
+      "name": "福袋【サイズ：S】2027 大人用",
+      "price": "¥19,800",
+      "img": "https://image1.shopserve.jp/rugbygoods.com/pic-labo/limg/fukubukuro_2027_S.png?t=20261217170501",
+      "url": "https://www.rugbygoods.com/SHOP/fukubukuro27-S.html"
+    },
+    {
+      "name": "福袋【サイズ：M】2027 大人用",
+      "price": "¥19,800",
+      "img": "https://image1.shopserve.jp/rugbygoods.com/pic-labo/limg/fukubukuro_2027_M.png?t=20261217170214",
+      "url": "https://www.rugbygoods.com/SHOP/fukubukuro27-M.html"
+    },
+    {
+      "name": "福袋【サイズ：L】2027 大人用",
+      "price": "¥19,800",
+      "img": "https://image1.shopserve.jp/rugbygoods.com/pic-labo/limg/fukubukuro_2027_L.png?t=20261217170011",
+      "url": "https://www.rugbygoods.com/SHOP/fukubukuro27-L.html"
+    },
+    {
+      "name": "福袋【サイズ：XL】2027 大人用",
+      "price": "¥19,800",
+      "img": "https://image1.shopserve.jp/rugbygoods.com/pic-labo/limg/fukubukuro_2027_XL.png?t=20261217165726",
+      "url": "https://www.rugbygoods.com/SHOP/fukubukuro27-XL.html"
+    },
+    {
+      "name": "福袋【サイズ：2XL】2027 大人用",
+      "price": "¥19,800",
+      "img": "https://image1.shopserve.jp/rugbygoods.com/pic-labo/limg/fukubukuro_2027_2XL.png?t=20261217170037",
+      "url": "https://www.rugbygoods.com/SHOP/fukubukuro27-2XL.html"
+    },
+    {
+      "name": "福袋【サイズ：3XL】2027 大人用",
+      "price": "¥19,800",
+      "img": "https://image1.shopserve.jp/rugbygoods.com/pic-labo/limg/fukubukuro_2027_3XL.png?t=20261211122516",
+      "url": "https://www.rugbygoods.com/SHOP/fukubukuro27-3XL.html"
     },
     {
       "name": "東芝ブレイブルーパス武蔵 2027 1STレプリカジャージー",
@@ -50,6 +116,12 @@
       "price": "¥3,300",
       "img": "https://image1.shopserve.jp/rugbygoods.com/pic-labo/limg/AB2027cal-1.jpg?t=20261214135940",
       "url": "https://www.rugbygoods.com/SHOP/AB2027cal.html"
+    },
+    {
+      "name": "福袋【サイズ：3XL】2027 大人用",
+      "price": "¥19,800",
+      "img": "https://image1.shopserve.jp/rugbygoods.com/pic-labo/limg/fukubukuro_2027_3XL.png?t=20261211122516",
+      "url": "https://www.rugbygoods.com/SHOP/fukubukuro27-3XL-K.html"
     },
     {
       "name": "ピースエイト めぐ流ナビパッチ",
@@ -170,78 +242,6 @@
       "price": "¥18,700",
       "img": "https://image1.shopserve.jp/rugbygoods.com/pic-labo/limg/CSI-HUR27MJ1-1.jpg?t=20261202165854",
       "url": "https://www.rugbygoods.com/SHOP/CSI-HUR27MJ1.html"
-    },
-    {
-      "name": "チーフス 2027 ホームジャージ",
-      "price": "¥18,700",
-      "img": "https://image1.shopserve.jp/rugbygoods.com/pic-labo/limg/CSI-CHR27MJ1-1.jpg?t=20261202163745",
-      "url": "https://www.rugbygoods.com/SHOP/CSI-CHR27MJ1.html"
-    },
-    {
-      "name": "チーフス 2027 アウェイジャージ",
-      "price": "¥18,700",
-      "img": "https://image1.shopserve.jp/rugbygoods.com/pic-labo/limg/CSI-CHR27MJ2-1.jpg?t=20261202163931",
-      "url": "https://www.rugbygoods.com/SHOP/CSI-CHR27MJ2.html"
-    },
-    {
-      "name": "クルセーダース 2027 ホームジャージ",
-      "price": "¥18,700",
-      "img": "https://image1.shopserve.jp/rugbygoods.com/pic-labo/limg/CSI-CRR27MJ1-1.jpg?t=20261202164128",
-      "url": "https://www.rugbygoods.com/SHOP/CSI-CRR27MJ1.html"
-    },
-    {
-      "name": "ブルーズ 2027 ホームジャージ",
-      "price": "¥18,700",
-      "img": "https://image1.shopserve.jp/rugbygoods.com/pic-labo/limg/CSI-BUR27YJ1-1.jpg?t=20261202165049",
-      "url": "https://www.rugbygoods.com/SHOP/CSI-BUR27MJ1.html"
-    },
-    {
-      "name": "ハイランダーズ 2027 ホームジャージ",
-      "price": "¥18,700",
-      "img": "https://image1.shopserve.jp/rugbygoods.com/pic-labo/limg/CSI-HIR27MJ1-1.jpg?t=20261202164455",
-      "url": "https://www.rugbygoods.com/SHOP/CSI-HIR27MJ1.html"
-    },
-    {
-      "name": "ハリケーンズ 2027 子供用ホームジャージ",
-      "price": "¥16,500",
-      "img": "https://image1.shopserve.jp/rugbygoods.com/pic-labo/limg/CSI-HUR27MJ1-1.jpg?t=20261202165854",
-      "url": "https://www.rugbygoods.com/SHOP/CSI-HUR27YJ1.html"
-    },
-    {
-      "name": "クルセーダース 2027 子供用ホームジャージ",
-      "price": "¥16,500",
-      "img": "https://image1.shopserve.jp/rugbygoods.com/pic-labo/limg/CSI-HIR26YJ1-1.png?t=20260130144654",
-      "url": "https://www.rugbygoods.com/SHOP/CSI-CRR27YJ1.html"
-    },
-    {
-      "name": "ブルーズ 2027 子供用ホームジャージ",
-      "price": "¥16,500",
-      "img": "https://image1.shopserve.jp/rugbygoods.com/pic-labo/limg/CSI-BUR27YJ1-1.jpg?t=20261202165049",
-      "url": "https://www.rugbygoods.com/SHOP/CSI-BUR27YJ1.html"
-    },
-    {
-      "name": "ハイランダーズ 2027 子供用ホームジャージ",
-      "price": "¥16,500",
-      "img": "https://image1.shopserve.jp/rugbygoods.com/pic-labo/limg/CSI-HIR27YJ1-1.jpg?t=20261202164742",
-      "url": "https://www.rugbygoods.com/SHOP/CSI-HIR27YJ1.html"
-    },
-    {
-      "name": "ハリケーンズ 2027 ホームショーツ",
-      "price": "¥9,900",
-      "img": "https://image1.shopserve.jp/rugbygoods.com/pic-labo/limg/CSI-HU27MPS1-1.jpg?t=20261202163028",
-      "url": "https://www.rugbygoods.com/SHOP/CSI-HU27MPS1.html"
-    },
-    {
-      "name": "チーフス 2027 ホームショーツ",
-      "price": "¥9,900",
-      "img": "https://image1.shopserve.jp/rugbygoods.com/pic-labo/limg/CSI-CH27MPS1-1.jpg?t=20261202162210",
-      "url": "https://www.rugbygoods.com/SHOP/CSI-CH27MPS1.html"
-    },
-    {
-      "name": "クルセーダース 2027 ホームショーツ",
-      "price": "¥9,900",
-      "img": "https://image1.shopserve.jp/rugbygoods.com/pic-labo/limg/CSI-CR27MPS1-1.jpg?t=20261202162049",
-      "url": "https://www.rugbygoods.com/SHOP/CSI-CR27MPS1.html"
     }
   ]
 }
