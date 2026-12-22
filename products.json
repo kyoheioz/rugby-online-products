@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T23:54:13.190Z",
+  "updated_at": "2026-12-22T04:47:07.422Z",
   "source": "shopserve-new-arrivals-scrape+basic-api",
   "count": 40,
   "items": [
@@ -116,12 +116,6 @@
       "price": "¥3,300",
       "img": "https://image1.shopserve.jp/rugbygoods.com/pic-labo/limg/AB2027cal-1.jpg?t=20261214135940",
       "url": "https://www.rugbygoods.com/SHOP/AB2027cal.html"
-    },
-    {
-      "name": "福袋【サイズ：3XL】2027 大人用",
-      "price": "¥19,800",
-      "img": "https://image1.shopserve.jp/rugbygoods.com/pic-labo/limg/fukubukuro_2027_3XL.png?t=20261211122516",
-      "url": "https://www.rugbygoods.com/SHOP/fukubukuro27-3XL-K.html"
     },
     {
       "name": "ピースエイト めぐ流ナビパッチ",
@@ -242,6 +236,12 @@
       "price": "¥18,700",
       "img": "https://image1.shopserve.jp/rugbygoods.com/pic-labo/limg/CSI-HUR27MJ1-1.jpg?t=20261202165854",
       "url": "https://www.rugbygoods.com/SHOP/CSI-HUR27MJ1.html"
+    },
+    {
+      "name": "チーフス 2027 ホームジャージ",
+      "price": "¥18,700",
+      "img": "https://image1.shopserve.jp/rugbygoods.com/pic-labo/limg/CSI-CHR27MJ1-1.jpg?t=20261202163745",
+      "url": "https://www.rugbygoods.com/SHOP/CSI-CHR27MJ1.html"
     }
   ]
 }
