@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-22T22:36:54.052Z",
+  "updated_at": "2026-12-23T03:57:29.858Z",
   "source": "shopserve-new-arrivals-scrape+basic-api",
   "count": 40,
   "items": [
+    {
+      "name": "アイルランド代表 26/27 レジェンドショーツ",
+      "price": "¥17,600",
+      "img": "https://image1.shopserve.jp/rugbygoods.com/pic-labo/limg/1176362001-1.webp?t=20261223120340",
+      "url": "https://www.rugbygoods.com/SHOP/1176362001.html"
+    },
+    {
+      "name": "アイルランド代表 26/27 DRILLキャップ グリーン",
+      "price": "¥11,000",
+      "img": "https://image1.shopserve.jp/rugbygoods.com/pic-labo/limg/1149935-1.jpg?t=20261223094703",
+      "url": "https://www.rugbygoods.com/SHOP/1149935.html"
+    },
+    {
+      "name": "アイルランド代表 26/27 DRILLキャップ ブラック",
+      "price": "¥11,000",
+      "img": "https://image1.shopserve.jp/rugbygoods.com/pic-labo/limg/1149936-1.webp?t=20261223093537",
+      "url": "https://www.rugbygoods.com/SHOP/1149936.html"
+    },
+    {
+      "name": "NEW ERA 9FORTY フランス代表 SEASONAL キャップ ダークグレー",
+      "price": "¥9,900",
+      "img": "https://image1.shopserve.jp/rugbygoods.com/pic-labo/limg/60658967-1.jpg?t=20261223092843",
+      "url": "https://www.rugbygoods.com/SHOP/60658967.html"
+    },
     {
       "name": "ギルバート製 日本代表 レプリカボール 5号",
       "price": "¥5,170",
@@ -218,30 +242,6 @@
       "price": "¥6,600",
       "img": "https://image1.shopserve.jp/rugbygoods.com/pic-labo/limg/RLUC2733-1.png?t=20261210145152",
       "url": "https://www.rugbygoods.com/SHOP/RLUC2733.html"
-    },
-    {
-      "name": "南アフリカ代表 スプリングボクス 25/26 クルートップ スウェット",
-      "price": "¥24,200",
-      "img": "https://image1.shopserve.jp/rugbygoods.com/pic-labo/limg/IU4611-1.jpg?t=20261210120922",
-      "url": "https://www.rugbygoods.com/SHOP/IU4611.html"
-    },
-    {
-      "name": "オーストラリア代表 ワラビーズ 26/27 Pre Match  Tシャツ",
-      "price": "¥22,000",
-      "img": "https://image1.shopserve.jp/rugbygoods.com/pic-labo/limg/TM14468-1.jpg?t=20261210115819",
-      "url": "https://www.rugbygoods.com/SHOP/TM14468.html"
-    },
-    {
-      "name": "ハリケーンズ 2027 ホームジャージ",
-      "price": "¥18,700",
-      "img": "https://image1.shopserve.jp/rugbygoods.com/pic-labo/limg/CSI-HUR27MJ1-1.jpg?t=20261202165854",
-      "url": "https://www.rugbygoods.com/SHOP/CSI-HUR27MJ1.html"
-    },
-    {
-      "name": "チーフス 2027 ホームジャージ",
-      "price": "¥18,700",
-      "img": "https://image1.shopserve.jp/rugbygoods.com/pic-labo/limg/CSI-CHR27MJ1-1.jpg?t=20261202163745",
-      "url": "https://www.rugbygoods.com/SHOP/CSI-CHR27MJ1.html"
     }
   ]
 }
